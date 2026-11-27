@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yorumlar | Frida Meyhane</title>
+  <meta name="description" content="Misafirlerimizin Frida Meyhane deneyimleri. Siz de görüşlerinizi bizimle paylaşın.">
+  <meta name="theme-color" content="#0d1b2a">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Frida Meyhane">
+  <meta property="og:title" content="Yorumlar | Frida Meyhane">
+  <meta property="og:description" content="Misafirlerimizin Frida Meyhane deneyimleri. Siz de görüşlerinizi bizimle paylaşın.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto+Slab:wght@600;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="assets/js/site-config.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Frida Meyhane ana sayfa">
+        <span class="brand__mark" aria-hidden="true">F</span>
+        <span>Frida Meyhane</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menü</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Menü</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="yorumlar.html" aria-current="page">Yorumlar</a></li>
+          <li><a class="site-nav__cta" href="iletisim.html">İletişim &amp; Rezervasyon</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Misafirlerimizden</span>
+        <h1>Değerli Yorumlarınız</h1>
+        <p>Sofralarımızı paylaşan misafirlerimizin Frida Meyhane deneyimleri.</p>
+      </div>
+    </section>
+    <div class="motif motif--dark" aria-hidden="true"></div>
+
+    <section class="section" aria-labelledby="reviews-title">
+      <div class="container">
+        <h2 id="reviews-title" class="visually-hidden">Misafir yorumları</h2>
+        <ul class="review-grid">
+          <li>
+            <figure class="review">
+              <blockquote><p>Mezeler inanılmaz lezzetliydi, ortam çok samimi. Kesinlikle tekrar geleceğim.</p></blockquote>
+              <figcaption>Ahmet Y.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="review">
+              <blockquote><p>Arkadaşlarla harika bir akşam geçirdik. Müzikler ve atmosfer efsaneydi.</p></blockquote>
+              <figcaption>Elif K.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="review">
+              <blockquote><p>Fiyat performans açısından çok iyi. Servis hızlı ve çalışanlar çok ilgili.</p></blockquote>
+              <figcaption>Mehmet D.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="review">
+              <blockquote><p>Gerçek meyhane kültürünü hissettiren nadir yerlerden biri.</p></blockquote>
+              <figcaption>Zeynep A.</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="review-form-title">
+      <div class="container" style="max-width:760px">
+        <div class="card">
+          <header class="section-head" style="margin-bottom:1.5rem">
+            <h2 id="review-form-title">Siz de yorumunuzu paylaşın</h2>
+            <p>Deneyiminizi duymak bizim için çok değerli.</p>
+          </header>
+          <form id="review-form" class="form" action="#" method="post">
+            <div id="review-status" class="notice notice--info" role="note">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+              <div><p>Yorum formu henüz bir servise bağlı değil; gönderilen yorumlar şu an bize ulaşmaz.</p></div>
+            </div>
+            <div class="form__row form__row--2">
+            <div class="field">
+              <label for="rev-name">Ad Soyad</label>
+              <input id="rev-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80" aria-describedby="rev-name-error">
+              <p class="field__error" id="rev-name-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="rev-email">E-posta</label>
+              <input id="rev-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="120" aria-describedby="rev-email-error rev-email-hint">
+              <p class="field__hint" id="rev-email-hint">E-posta adresiniz sitede yayınlanmaz.</p>
+              <p class="field__error" id="rev-email-error" aria-live="polite"></p>
+            </div>
+            </div>
+            <div class="field">
+              <label for="rev-message">Yorumunuz</label>
+              <textarea id="rev-message" name="message" rows="5" required minlength="10" maxlength="1000" aria-describedby="rev-message-error rev-message-hint"></textarea>
+              <p class="field__hint" id="rev-message-hint">En az 10, en fazla 1000 karakter.</p>
+              <p class="field__error" id="rev-message-error" aria-live="polite"></p>
+            </div>
+            <div class="hp" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden">
+              <label for="rev-website">Bu alanı boş bırakın</label>
+              <input type="text" id="rev-website" name="_gotcha" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="form-result notice" hidden></div>
+            <div class="form__footer">
+              <button class="btn btn--primary" type="submit">Yorumu gönder</button>
+              <a class="btn btn--outline" data-google-review href="#" target="_blank" rel="noopener" hidden>Google'da yorum yaz</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="motif motif--thin" aria-hidden="true"></div>
+    <div class="container site-footer__grid">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">F</span>
+          <span>Frida Meyhane</span>
+        </a>
+        <p>Geleneksel meyhane kültürü, samimi bir atmosfer ve özenle hazırlanan lezzetler.</p>
+      </div>
+      <div>
+        <h2>Ziyaret</h2>
+        <ul>
+          <li><span data-site="address">Kızılay, Ankara</span></li>
+          <li>Çalışma saatleri: <span data-site="hours">14:00 – 02:00</span></li>
+          <li>Telefon: <span data-site="phone">0555 555 55 55</span></li>
+          <li><a data-map-link href="https://www.google.com/maps/search/?api=1&amp;query=K%C4%B1z%C4%B1lay%2C%20Ankara" target="_blank" rel="noopener">Yol tarifi al <span class="visually-hidden">(yeni sekmede açılır)</span></a></li>
+        </ul>
+      </div>
+      <nav aria-label="Alt menü">
+        <h2>Hızlı Menü</h2>
+        <ul>
+          <li><a href="index.html#menu">Menü</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="yorumlar.html">Yorumlar</a></li>
+          <li><a href="iletisim.html">İletişim &amp; Rezervasyon</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container site-footer__bottom">
+      <p>© <span data-year>2026</span> Frida Meyhane. Tüm hakları saklıdır.</p>
+      <p>Alkollü içecekler 18 yaşından küçüklere satılmaz. · <a href="kaynaklar.html">Görsel kaynakları</a></p>
+    </div>
+  </footer>
+</body>
+</html>
